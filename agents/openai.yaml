@@ -1,0 +1,4 @@
+interface:
+  display_name: "PinDou57"
+  short_description: "将人物或建筑照片转换为可施工的拼豆网格图"
+  default_prompt: "使用 $pindou57 将这张照片转换为精确拼豆施工图。"
